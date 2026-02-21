@@ -1,11 +1,17 @@
 # Progetto Futuro 2026 - ITT E. Fermi Francavilla Fontana
 
-1. Creare un **virtual environment**
+1. creare un file chiamato `.gitignore`
+2. modificare il file aggiungendo
+   ```
+   .env
+   .venv/
+   ```
+3. Creare un **virtual environment**
     ```bash
     python -m venv .venv
     ```
     in questo modo creiamo un virtual environment chiamato `.venv` in cui installare le nostre librerie.
-2. Attivare il virtual environment:
+4. Attivare il virtual environment:
    In windows:
    
     ```bash
@@ -17,7 +23,7 @@
     ```bash
     source .venv/bin/activate
     ```
-
+5. Creare un file chiamato `.env`
 # Installazione delle librerie
 
 **Dopo** aver attivato l'environment, eseguire
